@@ -1,0 +1,242 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================================
+   DEMO 1 (PRIMARY): ARKA BEAUTY ATELIER — LUXURY IVORY/BURGUNDY
+   ========================================================= */
+:root {
+  --bg-canvas: #faf9f7;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f2efe9;
+  --text-primary: #1a1817;
+  --text-secondary: #5c5651;
+  --text-muted: #78716b;
+  --border-hairline: #e6e0d6;
+  --accent-primary: #7a2e3a;
+  --accent-primary-hover: #63232d;
+  --accent-gold: #9e7b4f;
+  --accent-soft: #f5ecee;
+  --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+  --font-display: "Markazi Text", "Vazirmatn", serif;
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-soft: 0 10px 30px -12px rgba(26, 24, 23, 0.08);
+  --glass-bg: #ffffff;
+  --glass-bg-subtle: #f2efe9;
+  --glass-border: #e6e0d6;
+  --glass-highlight: transparent;
+}
+
+.dark {
+  --bg-canvas: #111010;
+  --bg-surface: #1b1918;
+  --bg-subtle: #242120;
+  --text-primary: #f5f2ed;
+  --text-secondary: #c4bdb5;
+  --text-muted: #9a938b;
+  --border-hairline: #2e2a28;
+  --accent-primary: #c87d87;
+  --accent-primary-hover: #d8909a;
+  --accent-gold: #c4a273;
+  --accent-soft: #2b1d20;
+  --shadow-soft: 0 12px 32px -12px rgba(0, 0, 0, 0.45);
+  --glass-bg: #1b1918;
+  --glass-bg-subtle: #242120;
+  --glass-border: #2e2a28;
+  --glass-highlight: transparent;
+}
+
+/* =========================================================
+   DEMO 2: ARKA DIGITAL STOREFRONT — APPLE LIQUID GLASS
+   ========================================================= */
+html.demo-digital {
+  --bg-canvas: #eef3fb;
+  --bg-surface: rgba(255, 255, 255, 0.66);
+  --bg-subtle: rgba(255, 255, 255, 0.44);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border-hairline: rgba(148, 163, 184, 0.34);
+  --accent-primary: #0a66ff;
+  --accent-primary-hover: #0051d5;
+  --accent-gold: #0284c7;
+  --accent-soft: rgba(10, 102, 255, 0.1);
+  --radius-card: 22px;
+  --radius-control: 12px;
+  --shadow-soft: 0 18px 42px -18px rgba(15, 23, 42, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  --glass-bg: rgba(255, 255, 255, 0.64);
+  --glass-bg-subtle: rgba(241, 246, 255, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.72);
+  --glass-highlight: rgba(255, 255, 255, 0.85);
+}
+
+html.demo-digital.dark {
+  --bg-canvas: #070b14;
+  --bg-surface: rgba(17, 25, 44, 0.68);
+  --bg-subtle: rgba(22, 33, 58, 0.56);
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-hairline: rgba(148, 163, 184, 0.18);
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #0ea5e9;
+  --accent-gold: #7dd3fc;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --shadow-soft: 0 22px 48px -18px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  --glass-bg: rgba(15, 23, 42, 0.66);
+  --glass-bg-subtle: rgba(22, 33, 58, 0.56);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  direction: rtl;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+/* Liquid Glass ambient refraction mesh behind digital demo */
+html.demo-digital body {
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(14, 165, 233, 0.18), transparent 36%),
+    radial-gradient(circle at 86% 18%, rgba(37, 99, 235, 0.15), transparent 40%),
+    radial-gradient(circle at 50% 65%, rgba(99, 102, 241, 0.08), transparent 48%);
+  background-attachment: fixed;
+}
+
+html.demo-digital.dark body {
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.16), transparent 38%),
+    radial-gradient(circle at 86% 18%, rgba(37, 99, 235, 0.18), transparent 42%),
+    radial-gradient(circle at 50% 65%, rgba(14, 165, 233, 0.09), transparent 50%);
+}
+
+/* Liquid Glass surface elevation applied automatically inside digital demo */
+html.demo-digital .rounded-2xl,
+html.demo-digital .rounded-xl,
+html.demo-digital header,
+html.demo-digital footer,
+html.demo-digital aside,
+html.demo-digital [role="dialog"] {
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+}
+
+html.demo-digital .rounded-2xl.border {
+  box-shadow: var(--shadow-soft);
+}
+
+html.demo-digital.dark button.bg-\[var\(--accent-primary\)\] {
+  color: #061224;
+  font-weight: 600;
+}
+
+/* =========================================================
+   DEMO 3: ARKA CLINICAL PHARMACY — SWISS BOTANICAL EMERALD
+   ========================================================= */
+html.demo-pharmacy {
+  --bg-canvas: #f4f7f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e9f1ed;
+  --text-primary: #0f1f1a;
+  --text-secondary: #374b44;
+  --text-muted: #5a7068;
+  --border-hairline: #d3e2db;
+  --accent-primary: #0f766e;
+  --accent-primary-hover: #0d5e58;
+  --accent-gold: #9a6b2f;
+  --accent-soft: #e0f2ef;
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --shadow-soft: 0 12px 30px -14px rgba(15, 31, 26, 0.09);
+  --glass-bg: #ffffff;
+  --glass-bg-subtle: #e9f1ed;
+  --glass-border: #d3e2db;
+  --glass-highlight: transparent;
+}
+
+html.demo-pharmacy.dark {
+  --bg-canvas: #07110e;
+  --bg-surface: #0e1d18;
+  --bg-subtle: #152822;
+  --text-primary: #edf7f3;
+  --text-secondary: #bad1c8;
+  --text-muted: #84a397;
+  --border-hairline: #1f3930;
+  --accent-primary: #2dd4bf;
+  --accent-primary-hover: #5eead4;
+  --accent-gold: #d4a85c;
+  --accent-soft: rgba(45, 212, 191, 0.14);
+  --shadow-soft: 0 18px 42px -16px rgba(0, 0, 0, 0.55);
+  --glass-bg: #0e1d18;
+  --glass-bg-subtle: #152822;
+  --glass-border: #1f3930;
+  --glass-highlight: transparent;
+}
+
+html.demo-pharmacy.dark button.bg-\[var\(--accent-primary\)\] {
+  color: #042f2e;
+  font-weight: 600;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-hairline);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

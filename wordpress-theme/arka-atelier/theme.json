@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "920px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "canvas", "color": "#faf9f7", "name": "بوم روشن" },
+        { "slug": "surface", "color": "#ffffff", "name": "سطح کارت" },
+        { "slug": "subtle", "color": "#f2efe9", "name": "بژ سنگی ملایم" },
+        { "slug": "primary-ink", "color": "#1a1817", "name": "متن اصلی" },
+        { "slug": "rosewood", "color": "#7a2e3a", "name": "زرشکی رزگلد برند" },
+        { "slug": "champagne-gold", "color": "#9e7b4f", "name": "طلایی شامپاینی" },
+        { "slug": "obsidian", "color": "#111010", "name": "تیره ابسیدین" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Vazirmatn\", Tahoma, sans-serif",
+          "slug": "vazirmatn",
+          "name": "وزیرمتن"
+        },
+        {
+          "fontFamily": "\"Markazi Text\", \"Vazirmatn\", serif",
+          "slug": "markazi",
+          "name": "مرکزی تکست"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--bg-canvas)",
+      "text": "var(--text-primary)"
+    },
+    "typography": {
+      "fontFamily": "var(--font-sans)",
+      "lineHeight": "1.8"
+    }
+  }
+}

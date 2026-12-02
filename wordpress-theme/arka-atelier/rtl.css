@@ -1,0 +1,53 @@
+/* RTL Stylesheet for Arka Beauty & Digital Atelier */
+html,
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-sans);
+}
+
+.woocommerce ul.products,
+.woocommerce-page ul.products {
+  direction: rtl;
+}
+
+.woocommerce div.product div.images {
+  float: right;
+}
+
+.woocommerce div.product div.summary {
+  float: left;
+}
+
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table td {
+  text-align: right;
+}
+
+.woocommerce form .form-row-first {
+  float: right;
+}
+
+.woocommerce form .form-row-last {
+  float: left;
+}
+
+.woocommerce .woocommerce-ordering {
+  float: left;
+}
+
+.woocommerce .woocommerce-result-count {
+  float: right;
+}
+
+@media (max-width: 768px) {
+  .woocommerce div.product div.images,
+  .woocommerce div.product div.summary,
+  .woocommerce form .form-row-first,
+  .woocommerce form .form-row-last,
+  .woocommerce .woocommerce-ordering,
+  .woocommerce .woocommerce-result-count {
+    float: none;
+    width: 100%;
+  }
+}

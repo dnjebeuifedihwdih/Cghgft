@@ -1,0 +1,6 @@
+{
+  "name": "مجموعه زیبایی آرکا",
+  "description": "آتلیه تخصصی زیبایی آرکا (میکاپ عروس، رنگ و احیای مو، فیشیال بالینی پوست) به همراه دموی کامل فروشگاه کالای دیجیتال آرکا با طراحی لیکویید گلس، سازگار با المنتور و ووکامرس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,230 @@
+/* ==========================================================================
+   Apple Liquid Glass Design System — Arka Digital Storefront Demo (WP + WC + Elementor)
+   ========================================================================== */
+
+body.ff-demo-digital {
+  --bg-canvas: #eef3fb;
+  --bg-surface: rgba(255, 255, 255, 0.68);
+  --bg-subtle: rgba(255, 255, 255, 0.46);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --border-hairline: rgba(148, 163, 184, 0.34);
+  --accent-primary: #0a66ff;
+  --accent-primary-hover: #0051d5;
+  --accent-gold: #0284c7;
+  --accent-soft: rgba(10, 102, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.72);
+  --radius-card: 22px;
+  --radius-control: 12px;
+  --shadow-soft: 0 18px 42px -16px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(at 88% 8%, rgba(10, 102, 255, 0.16) 0px, transparent 48%),
+    radial-gradient(at 12% 16%, rgba(14, 165, 233, 0.16) 0px, transparent 44%),
+    radial-gradient(at 80% 78%, rgba(99, 102, 241, 0.12) 0px, transparent 48%),
+    radial-gradient(at 16% 88%, rgba(56, 189, 248, 0.14) 0px, transparent 46%);
+  background-attachment: fixed;
+}
+
+html.dark body.ff-demo-digital {
+  --bg-canvas: #070b14;
+  --bg-surface: rgba(17, 25, 44, 0.70);
+  --bg-subtle: rgba(22, 33, 58, 0.56);
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-hairline: rgba(148, 163, 184, 0.22);
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #0ea5e9;
+  --accent-gold: #7dd3fc;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --glass-highlight: rgba(255, 255, 255, 0.14);
+  --shadow-soft: 0 20px 50px -16px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(at 86% 6%, rgba(14, 165, 233, 0.22) 0px, transparent 46%),
+    radial-gradient(at 14% 18%, rgba(59, 130, 246, 0.18) 0px, transparent 42%),
+    radial-gradient(at 78% 82%, rgba(99, 102, 241, 0.16) 0px, transparent 46%),
+    radial-gradient(at 18% 84%, rgba(6, 182, 212, 0.14) 0px, transparent 44%);
+  background-attachment: fixed;
+}
+
+/* Liquid Glass Sticky Header */
+body.ff-demo-digital .ff-header,
+body.ff-demo-digital .ff-header.ff-header-elementor {
+  background: rgba(255, 255, 255, 0.66) !important;
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border-bottom: 1px solid var(--border-hairline);
+  box-shadow: 0 8px 28px -14px rgba(15, 23, 42, 0.12), inset 0 -1px 0 rgba(255, 255, 255, 0.4);
+}
+
+html.dark body.ff-demo-digital .ff-header,
+html.dark body.ff-demo-digital .ff-header.ff-header-elementor {
+  background: rgba(11, 18, 34, 0.72) !important;
+  box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.6), inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Translucent Glass Cards, Containers & WooCommerce Boxes */
+body.ff-demo-digital .ff-card,
+body.ff-demo-digital .ff-metrics-strip,
+body.ff-demo-digital .ff-cta-banner,
+body.ff-demo-digital .ff-list-box,
+body.ff-demo-digital .ff-faq-box,
+body.ff-demo-digital .ff-quote-box,
+body.ff-demo-digital .ff-empty-box,
+body.ff-demo-digital .ff-standard-item,
+body.ff-demo-digital .ff-card-surface,
+body.ff-demo-digital .ff-cart-item-card,
+body.ff-demo-digital .ff-cart-summary-card,
+body.ff-demo-digital .ff-empty-cart-box,
+body.ff-demo-digital .woocommerce div.product div.summary,
+body.ff-demo-digital .woocommerce div.product .woocommerce-tabs .panel,
+body.ff-demo-digital .woocommerce-checkout .col2-set .col-1,
+body.ff-demo-digital .woocommerce-checkout .col2-set .col-2,
+body.ff-demo-digital .woocommerce-checkout #order_review,
+body.ff-demo-digital .woocommerce-account .woocommerce-MyAccount-navigation,
+body.ff-demo-digital .woocommerce-account .woocommerce-MyAccount-content,
+body.ff-demo-digital .e-con.ff-el-surface,
+body.ff-demo-digital .e-con.ff-el-card,
+body.ff-demo-digital .ff-stories-card,
+body.ff-demo-digital .ff-el-metrics-vertical,
+body.ff-demo-digital .elementor-widget-accordion .elementor-accordion {
+  background: var(--bg-surface) !important;
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid var(--border-hairline) !important;
+  box-shadow: var(--shadow-soft);
+}
+
+body.ff-demo-digital .ff-band-subtle,
+body.ff-demo-digital .e-con.ff-el-subtle,
+body.ff-demo-digital .ff-footer {
+  background: var(--bg-subtle) !important;
+  backdrop-filter: blur(20px) saturate(170%);
+  -webkit-backdrop-filter: blur(20px) saturate(170%);
+  border-color: var(--border-hairline) !important;
+  box-shadow: inset 0 1px 0 var(--glass-highlight);
+}
+
+body.ff-demo-digital .ff-modal-card,
+body.ff-demo-digital .ff-drawer-panel,
+body.ff-demo-digital .ff-mini-cart-panel {
+  background: rgba(255, 255, 255, 0.84) !important;
+  backdrop-filter: blur(28px) saturate(195%);
+  -webkit-backdrop-filter: blur(28px) saturate(195%);
+  border-color: var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+}
+
+html.dark body.ff-demo-digital .ff-modal-card,
+html.dark body.ff-demo-digital .ff-drawer-panel,
+html.dark body.ff-demo-digital .ff-mini-cart-panel {
+  background: rgba(12, 19, 36, 0.88) !important;
+}
+
+body.ff-demo-digital .ff-hero-media {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--border-hairline);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Form Controls & Outline Buttons in Liquid Glass */
+body.ff-demo-digital .ff-btn-outline,
+body.ff-demo-digital .ff-el-outline-btn .elementor-button,
+body.ff-demo-digital .ff-icon-btn,
+body.ff-demo-digital .ff-slider-btn,
+body.ff-demo-digital .ff-filter-tab {
+  background: var(--bg-surface) !important;
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border-color: var(--border-hairline) !important;
+  color: var(--text-primary) !important;
+}
+
+body.ff-demo-digital .ff-btn-outline:hover,
+body.ff-demo-digital .ff-el-outline-btn .elementor-button:hover,
+body.ff-demo-digital .ff-icon-btn:hover,
+body.ff-demo-digital .ff-slider-btn:hover {
+  border-color: var(--accent-primary) !important;
+  color: var(--accent-primary) !important;
+}
+
+body.ff-demo-digital .ff-filter-tab.is-active,
+body.ff-demo-digital .ff-slider-dot.is-active {
+  background: var(--accent-primary) !important;
+  border-color: var(--accent-primary) !important;
+}
+
+/* Primary Buttons & Dark Mode High Contrast */
+body.ff-demo-digital .ff-btn-primary,
+body.ff-demo-digital .woocommerce ul.products li.product .button,
+body.ff-demo-digital .woocommerce div.product form.cart .single_add_to_cart_button,
+body.ff-demo-digital .woocommerce-cart .wc-proceed-to-checkout a.checkout-button,
+body.ff-demo-digital .woocommerce #place_order {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-gold)) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 24px -10px rgba(10, 102, 255, 0.55);
+}
+
+html.dark body.ff-demo-digital .ff-btn-primary,
+html.dark body.ff-demo-digital .ff-filter-tab.is-active,
+html.dark body.ff-demo-digital .woocommerce ul.products li.product .button,
+html.dark body.ff-demo-digital .woocommerce div.product form.cart .single_add_to_cart_button,
+html.dark body.ff-demo-digital .woocommerce-cart .wc-proceed-to-checkout a.checkout-button,
+html.dark body.ff-demo-digital .woocommerce #place_order,
+html.dark body.ff-demo-digital .ff-el-primary-btn .elementor-button {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-gold)) !important;
+  border-color: transparent !important;
+  color: #061224 !important;
+  font-weight: 600;
+}
+
+html.dark body.ff-demo-digital .elementor-button {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+html.dark body.ff-demo-digital .ff-el-outline-btn .elementor-button {
+  color: #f1f5f9 !important;
+  font-weight: 500;
+}
+
+/* Form inputs inside Liquid Glass */
+body.ff-demo-digital .ff-form-group input,
+body.ff-demo-digital .ff-form-group select,
+body.ff-demo-digital .ff-form-group textarea,
+body.ff-demo-digital .woocommerce .woocommerce-ordering select,
+body.ff-demo-digital .woocommerce form .form-row input.input-text,
+body.ff-demo-digital .woocommerce form .form-row textarea,
+body.ff-demo-digital .woocommerce form .form-row select,
+body.ff-demo-digital .ff-coupon-box input {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(12px);
+  border-color: var(--border-hairline);
+}
+
+html.dark body.ff-demo-digital .ff-form-group input,
+html.dark body.ff-demo-digital .ff-form-group select,
+html.dark body.ff-demo-digital .ff-form-group textarea,
+html.dark body.ff-demo-digital .woocommerce .woocommerce-ordering select,
+html.dark body.ff-demo-digital .woocommerce form .form-row input.input-text,
+html.dark body.ff-demo-digital .woocommerce form .form-row textarea,
+html.dark body.ff-demo-digital .woocommerce form .form-row select,
+html.dark body.ff-demo-digital .ff-coupon-box input {
+  background: rgba(15, 23, 42, 0.65);
+}
+
+/* Smooth glass hover lift */
+body.ff-demo-digital .ff-card:hover,
+body.ff-demo-digital .e-con.ff-el-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(10, 102, 255, 0.42) !important;
+}
+
+html.dark body.ff-demo-digital .ff-card:hover,
+html.dark body.ff-demo-digital .e-con.ff-el-card:hover {
+  border-color: rgba(56, 189, 248, 0.45) !important;
+}
